@@ -1,0 +1,3 @@
+version: 1
+id: weather-spec
+remote: https://github.com/abilov042/weather-spec.git
