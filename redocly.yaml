@@ -1,0 +1,7 @@
+extends:
+  - recommended-strict
+rules:
+  # The project has no licence yet.
+  info-license: off
+  no-invalid-media-type-examples: error
+  no-invalid-parameter-examples: error
