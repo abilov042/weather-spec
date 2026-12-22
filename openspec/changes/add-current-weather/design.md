@@ -73,7 +73,7 @@ Two helper forms of a name, both starting from NFC text lowercased with Azerbaij
 Steps, stopping at the first hit:
 
 1. Query the typed name. Use the most populous Azerbaijan result with the same key.
-2. If the name has none of the letters ə ı ş ç ğ ö ü (checked after lowercasing) and there are results, use the first one.
+2. If the typed name has none of the letters ə ı ş ç ğ ö ü or their capitals Ə İ Ş Ç Ğ Ö Ü, and there are results, use the first one. A plain `I` does not count, otherwise "VIENNA" would be matched differently from "Vienna".
 3. Query the fallback spelling if it differs. Use the most populous Azerbaijan result with the same key.
 4. Across both queries, use the most populous result from any country with the same key.
 5. Use the first result of the first query, then of the second.
